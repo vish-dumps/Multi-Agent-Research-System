@@ -1,0 +1,31 @@
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+
+# LangGraph (Multi-Agent)
+langgraph
+
+# LLM Integrations
+langchain-groq
+
+# Search Tool
+tavily-python
+
+# Environment Variables
+python-dotenv
+
+# HTTP Requests
+requests
+
+# Data Validation
+pydantic
+
+# Pretty Printing
+rich
+
+# Token Counting
+tiktoken
+
+# Optional Utilities
+typing-extensions
